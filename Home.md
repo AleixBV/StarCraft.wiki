@@ -1,0 +1,31 @@
+# StarCraft: Last Hope
+
+![](http://i.imgur.com/34plJIx.png)
+
+### Intro
+StarCraft Survival is a project for the Project 2 subject on the Design and Development of Videogames degree at Centre de la Imatge i la Tecnologia Multimedia (CITM), Terrassa. Our aim will be to create a survival mode using the mechanics, units, buildings and art of the original StarCraft, developed by Blizzard in 1998. The player will control Terran, and its mission will be to resist waves of furious Zerg that will attack you until the reinforcements arrives!
+
+### Team members
+The team, named as BrainWashing Studio, consists of 8 members. Each member will control a specific branch during the development.
+
+* @crandino : Team Leader
+* @weprikjm, @AleixBV : Code
+* @RogerOlasz : Design
+* @AGM16 : Art / Audio
+* @rohomedesriu : UI
+* @mickifricki: Management
+* @N4bi : QA
+
+### Index
+1. **[History of Starcraft](https://github.com/crandino/StarCraft/wiki/History-of-Starcraft)**: History of the game, technical details and other similar games on the market.
+2. **[Game Design Document (GDD)](https://github.com/crandino/StarCraft/wiki/Game-Design-Document)**: Game pilars, narrative structure, controls and gameplay features.
+3. **[User Interface (UI)](https://github.com/crandino/StarCraft/wiki/UI-Document)**: Menus and HUD, from technical and artistic point of view.
+4. **[Art](https://github.com/crandino/StarCraft/wiki/Art-Bible)**: Original art, new concepts arts and art purpose.
+5. **[Audio](https://github.com/crandino/StarCraft/wiki/Audio)**: Music and sound effects used in the game.
+6. **[Tech Document](https://github.com/crandino/StarCraft/wiki/Technical-Document)**: UML, code style, target hardware, performance budgets, branching policy,
+version list and build changelist and build delivery method.
+7. **[QA Plan](https://github.com/crandino/StarCraft/wiki/QA-Plan)**: Stabilization procedure, QA workflows for each development stage.
+8. **[Production Plan](https://github.com/crandino/StarCraft/wiki/Production-Plan)**: General calendar of work (sprints and milestones), risk and contingency list, user stories, record of the meetings and log of average estimation deviation.
+
+***
+[Here](https://help.github.com/categories/writing-on-github), a link about formatting this wiki page! 
